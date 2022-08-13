@@ -18,5 +18,17 @@ Select OAuth Client ID
 After you get to the next Webpage klick the button "CONFIGURE CONCENT SCREEN"
 ![6Configure Concent](https://user-images.githubusercontent.com/71390146/184511704-c71cd79b-3e88-48a8-a0cd-6a0d6c1c2174.jpg)
 
+Select "External" and click on the "CREATE" button
+![7External](https://user-images.githubusercontent.com/71390146/184511866-cee1e178-d859-487b-9c3a-2b55929fdcdd.jpg)
+
+Type how you want to name the App in the App name field and select your email address for the User support email
+![8App information](https://user-images.githubusercontent.com/71390146/184511934-8f949de7-5e90-4423-be00-affbdfcd3b6d.jpg)
+
+Scroll down and type your Email in the User support field and click "SAVE AND CONTINUE"
+![8 1Appinformation](https://user-images.githubusercontent.com/71390146/184511949-3babcc22-ae42-4fdb-8940-67f64da8c37f.jpg)
+
+
+
+
 
 
